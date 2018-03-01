@@ -1,1 +1,1 @@
-Welcome to the helixjs wiki!
+Sorry, I don't know, why is it possible to create wiki in your's repository O_o
